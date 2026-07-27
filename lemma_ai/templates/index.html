@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lemma Impressions AI</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <!-- ── HEADER ────────────────────────────────────────────── -->
+      <div class="header">
+        <div class="logo"><span>Lemma Impressions AI</span></div>
+        <p class="subtitle">
+          Upload a device log file &middot; Get impression analytics
+        </p>
+        <div class="pills">
+          <span class="pill">Daily Aggregation</span>
+          <span class="pill">Hourly Breakdown</span>
+          <span class="pill">Creative Mix (HHI)</span>
+        </div>
+      </div>
+
+      <!-- ── UPLOAD ────────────────────────────────────────────── -->
+      <div id="uploadSection">
+        <div class="upload-area" id="dropZone">
+          <input
+            type="file"
+            name="logfile"
+            id="fileInput"
+            accept=".txt,.log,.csv"
+          />
+          <div class="upload-icon">📂</div>
+          <h3>Drop your log file here or click to browse</h3>
+          <p>
+            Accepts .txt, .log files &middot; Lemma SDK format &middot; Max 200
+            MB
+          </p>
+        </div>
+        <div class="file-info" id="fileInfo">
+          <span>📄</span>
+          <span class="name" id="fileName"></span>
+          <span class="size" id="fileSize"></span>
+        </div>
+        <button class="btn" id="analyzeBtn">Analyze Impressions →</button>
+      </div>
+
+      <!-- ── LOADING ───────────────────────────────────────────── -->
+      <div class="loading" id="loading">
+        <div class="loader"></div>
+        <p>Analyzing log file…</p>
+        <div class="steps">
+          Parsing log → Counting impressions → Computing creative mix
+        </div>
+      </div>
+
+      <!-- ── RESULTS (rendered by JS) ──────────────────────────── -->
+      <div class="results" id="results"></div>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
