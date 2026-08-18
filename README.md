@@ -1,4 +1,4 @@
-# 🧠 Lemma Impressions AI
+# 🧠  Daily Impressions AI
 
 AI-powered Lemma SDK ad log analyzer that delivers daily impression analytics per device using machine learning algorithms.
 
